@@ -1,0 +1,18 @@
+{
+  "last_run": "2026-08-08T13:16:57",
+  "symbol": "SI=F",
+  "levels": {
+    "latest_close": 63.33,
+    "support": 55.01,
+    "resistance": 65.05,
+    "atr": 1.56,
+    "buy_point": 55.25,
+    "sell_point": 64.82,
+    "breakout_point": 65.28,
+    "breakdown_point": 54.78,
+    "trend": "range"
+  },
+  "report_path": "C:\\Users\\Shrey Jain\\Desktop\\New folder\\SHREYS SUMMER PROJECTS\\silver\\reports\\silver_report_2026-08-08.html",
+  "email_sent": false,
+  "graph_path": "C:\\Users\\Shrey Jain\\Desktop\\New folder\\SHREYS SUMMER PROJECTS\\silver\\reports\\silver_report_2026-08-08.svg"
+}
